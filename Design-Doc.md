@@ -26,6 +26,7 @@
 
 - 마이페이지: /mypage
 
+## Mark Up
 <img width="1130" alt="스크린샷 2021-01-08 오전 12 41 13" src="https://user-images.githubusercontent.com/67946956/103912115-3b583b80-514a-11eb-9c96-11a019393c6e.png">
 
 <img width="330" src= "https://user-images.githubusercontent.com/38103082/103869513-c0712f80-510d-11eb-85a4-484cc9a7d126.png">
