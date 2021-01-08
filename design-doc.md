@@ -3,30 +3,32 @@
 - 크라우드 펀딩 전체 페이지 : /
     - 상품 미리보기 컴포넌트
 
-<img width="1130" alt="스크린샷 2021-01-08 오전 12 41 13" src="https://user-images.githubusercontent.com/67946956/103912115-3b583b80-514a-11eb-9c96-11a019393c6e.png">
-
 - 각 펀딩 상세 페이지 : /detail/id
     - 스토리 (상품 설명) 컴포넌트
     - 펀딩시에는 기존에 사용자가 가지고 있었던 포인트를 사용하는 형식으로 진행. 실시간 반영 되도록!
     - 해당 국가 언어로 설명 제공 (번역 api)
     - 제품 추천: 캐글, 라이언님 자료 이용 (여기에 있는 나라 데이터로 제공하는 언어 한정함)
-<img width="330" src= "https://user-images.githubusercontent.com/38103082/103869513-c0712f80-510d-11eb-85a4-484cc9a7d126.png">
 
 - 로그인 페이지 : /login
-
-<img width = "330" src = "https://user-images.githubusercontent.com/49175629/103841037-14f8b880-50d6-11eb-8dd8-370977aeaa0b.png">
 
 - 회원가입 페이지: /signup/email
     - 국가 입력하는 필드
     - 관심있는 카테고리로 추천에 반영하도록
+
+- 아이디, 비밀번호 찾기 페이지: /find/id, /find/pwd
+
+- 마이페이지: /mypage
+
+<img width="1130" alt="스크린샷 2021-01-08 오전 12 41 13" src="https://user-images.githubusercontent.com/67946956/103912115-3b583b80-514a-11eb-9c96-11a019393c6e.png">
+
+<img width="330" src= "https://user-images.githubusercontent.com/38103082/103869513-c0712f80-510d-11eb-85a4-484cc9a7d126.png">
+
+<img width = "330" src = "https://user-images.githubusercontent.com/49175629/103841037-14f8b880-50d6-11eb-8dd8-370977aeaa0b.png">
+
 <img width="330" alt="스크린샷 2021-01-08 오전 12 33 09" src="https://user-images.githubusercontent.com/67946956/103911204-17482a80-5149-11eb-98b0-f8494581967d.png">
 
 <img width="330" src = "https://user-images.githubusercontent.com/67946956/103787318-c967ef80-5080-11eb-9513-ca7735fa07c2.png">
 
-- 찾기 페이지: /find/id, /find/pwd
-<img width="413" alt="스크린샷 2021-01-08 오전 12 37 28" src="https://user-images.githubusercontent.com/67946956/103911710-b10fd780-5149-11eb-9bab-a44c4d4b1258.png">
-
-
-- 마이페이지: /mypage
+<img width="330" alt="스크린샷 2021-01-08 오전 12 37 28" src="https://user-images.githubusercontent.com/67946956/103911710-b10fd780-5149-11eb-9bab-a44c4d4b1258.png">
 
 <img width = "330" src = "https://user-images.githubusercontent.com/67946956/103911551-86be1a00-5149-11eb-96fa-b03b2ba64f94.png">
