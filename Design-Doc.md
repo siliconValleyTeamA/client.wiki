@@ -1,9 +1,12 @@
 ## 프로젝트 기반 펀딩사이트 
 
+## 동작방식
 <img width="725" alt="스크린샷 2021-01-08 오전 10 13 21" src="https://user-images.githubusercontent.com/67946956/103962386-315e2900-519a-11eb-81e4-cf310f26b552.png">
 
+## 사용기술
 <img width="811" alt="스크린샷 2021-01-08 오전 10 14 01" src="https://user-images.githubusercontent.com/67946956/103962437-489d1680-519a-11eb-8291-a554fc0f75f5.png">
 
+## 페이지 구성 
 - 크라우드 펀딩 전체 페이지 : /
     - 상품 미리보기 컴포넌트
 
