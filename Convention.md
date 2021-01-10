@@ -2,6 +2,7 @@
 ### 파일명
 
 - 파일명은 기본적으로 PascalCase로 작성한다.
+- 컴포넌트 파일명과 style 파일명은 같다.
 
 예시: MainPage.js
 
