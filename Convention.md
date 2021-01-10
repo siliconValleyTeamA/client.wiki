@@ -20,6 +20,10 @@
 - 함수명을 축약하지 않는다.
 - boolean형을 return하는 함수는 앞에 check를 붙인다.
 
+### 스타일
+
+- 스타일 사이의 구분자는 -를 사용한다.
+
 ## 🙄 Issue Conventions
 - Issue 내용은 Todo-List 형식으로 작성한다.
 
