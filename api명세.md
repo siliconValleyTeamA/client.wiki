@@ -39,7 +39,6 @@ language는 브라우저단에 저장
 | --------- | --------- | ------------------------ |
 | `success` | `boolean` | Whether signed in or not |
 
-
 # ⭐️Get Jjim List
 ## Request
 
@@ -136,7 +135,7 @@ language는 브라우저단에 저장
 | --------- | --------- | ------------------------ |
 | `success` | `boolean` | Whether modified or not |
 
-# ⭐️Get a Cart List
+# ⭐️Get a Project List in Cart
 ## Request
 
 ### Endpoint
@@ -147,7 +146,7 @@ language는 브라우저단에 저장
 
 | Property  | Type      | Description              |
 | --------- | --------- | ------------------------ |
-| `cartList` | `Cart[]` | Get Cart list  |
+| `projectList` | `Cart[]` | Get a Project List in Cart  |
 
 # ⭐️Create a Cart 
 ## Request
@@ -180,7 +179,7 @@ language는 브라우저단에 저장
 | Property   | Type     | Description   |
 | ---------- | -------- | ------------- |
 | `Project_id`       | `int` |    project id    |
-| `point` | `string` | amount of money |
+| `point` | `int` | amount of money |
 
 ## Response
 
