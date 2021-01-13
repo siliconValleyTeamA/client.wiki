@@ -44,7 +44,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/jjims`
+**`GET`** `/api/jjim`
 
 ## Response
 
