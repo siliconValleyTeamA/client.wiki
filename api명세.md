@@ -1,7 +1,7 @@
 ## 에러처리
-200
-404
-500 이상
+- 200
+- 404
+- 500 이상
 
 # ⭐️Log In
 ## Request
@@ -52,6 +52,44 @@ language는 브라우저단에 저장
 | Property  | Type      | Description              |
 | --------- | --------- | ------------------------ |
 | `jjimList` | `Jjim[]` | Get Jjim list  |
+
+# ⭐️Create a Jjim 
+## Request
+
+### Endpoint
+
+**`POST`** `/api/jjim/`
+
+### Body
+
+| Property   | Type     | Description   |
+| ---------- | -------- | ------------- |
+| `project_id`       | `int` |    project id    |
+
+## Response
+
+| Property  | Type      | Description              |
+| --------- | --------- | ------------------------ |
+| `jjim_id` | `int` | created jjim id |
+
+# ⭐️Remove a Jjim 
+## Request
+
+### Endpoint
+
+**`DELETE`** `/api/jjim/`
+
+### Body
+
+| Property   | Type     | Description   |
+| ---------- | -------- | ------------- |
+| `jjim_id`       | `int` |    jjim id    |
+
+## Response
+
+| Property  | Type      | Description              |
+| --------- | --------- | ------------------------ |
+| `success` | `boolean` | Whether deleted or not |
 
 # ⭐️Get a History Data
 ## Request
@@ -110,6 +148,25 @@ language는 브라우저단에 저장
 | Property  | Type      | Description              |
 | --------- | --------- | ------------------------ |
 | `cartList` | `Cart[]` | Get Cart list  |
+
+# ⭐️Create a Cart 
+## Request
+
+### Endpoint
+
+**`POST`** `/api/cart/`
+
+### Body
+
+| Property   | Type     | Description   |
+| ---------- | -------- | ------------- |
+| `project_id`       | `int` |    project id    |
+
+## Response
+
+| Property  | Type      | Description              |
+| --------- | --------- | ------------------------ |
+| `cart_id` | `int` | created cart id |
 
 # ⭐️Modify a cart
 ## Request
