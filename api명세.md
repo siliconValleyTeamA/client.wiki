@@ -98,6 +98,60 @@ language는 브라우저단에 저장
 | --------- | --------- | ------------------------ |
 | `success` | `boolean` | Whether modified or not |
 
+# ⭐️Get a Cart List
+## Request
+
+### Endpoint
+
+**`GET`** `/api/cart`
+
+## Response
+
+| Property  | Type      | Description              |
+| --------- | --------- | ------------------------ |
+| `cartList` | `Cart[]` | Get Cart list  |
+
+# ⭐️Modify a cart
+## Request
+
+### Endpoint
+
+**`PUT`** `/api/cart/`
+
+### Body
+
+| Property   | Type     | Description   |
+| ---------- | -------- | ------------- |
+| `Project_id`       | `int` |    project id    |
+| `point` | `string` | amount of money |
+
+## Response
+
+| Property  | Type      | Description              |
+| --------- | --------- | ------------------------ |
+| `success` | `boolean` | Whether modified or not |
+
+# ⭐️Remove a Cart 
+## Request
+
+### Endpoint
+
+**`DELETE`** `/api/cart/`
+
+### Body
+
+| Property   | Type     | Description   |
+| ---------- | -------- | ------------- |
+| `project_id`       | `int` |    project id    |
+
+## Response
+
+| Property  | Type      | Description              |
+| --------- | --------- | ------------------------ |
+| `success` | `boolean` | Whether deleted or not |
+
+
+
 # ⭐️Get ProjectList 
 ## Request
 
@@ -128,7 +182,7 @@ language는 브라우저단에 저장
 # ⭐️PopularPage
 ## Request
 
-### Get Endpoint
+### Endpoint
 
 **`GET`** `/api/popular`
 
