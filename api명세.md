@@ -122,7 +122,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/history`
+**`GET`** `/api/user/history`
 
 ## Response
 
@@ -135,7 +135,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/point`
+**`GET`** `/api/user/point`
 
 ## Response
 
@@ -148,7 +148,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`POST`** `/api/point/charge`
+**`POST`** `/api/user/point/charge`
 
 ### Body
 
@@ -168,7 +168,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`POST`** `/api/funding`
+**`POST`** `/api/user/funding`
 
 ### Body
 
@@ -202,7 +202,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`POST`** `/api/cart/`
+**`POST`** `/api/user/cart/`
 
 ### Body
 
@@ -221,7 +221,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`PUT`** `/api/cart/`
+**`PUT`** `/api/user/cart/`
 
 ### Body
 
@@ -241,7 +241,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`DELETE`** `/api/cart/`
+**`DELETE`** `/api/user/cart/`
 
 ### Body
 
@@ -262,8 +262,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/category/:categoryId`
-
+**`GET`** `/api/category/:categoryId/:filterType`
 
 ## Response
 
