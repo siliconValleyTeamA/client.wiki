@@ -143,24 +143,26 @@ language는 브라우저단에 저장
 | --------- | --------- | ------------------------ |
 | `point` | `int` | Get point information  |
 
-# ⭐️Modify a Point
+# ⭐️Funding a Project
 ## Request
 
 ### Endpoint
 
-**`PUT`** `/api/point`
+**`POST`** `/api/funding`
 
 ### Body
 
 | Property   | Type     | Description   |
 | ---------- | -------- | ------------- |
+| `project_id`       | `int` |   project id    |
 | `point`       | `int` |    amount of point    |
+
 
 ## Response
 
 | Property  | Type      | Description              |
 | --------- | --------- | ------------------------ |
-| `success` | `boolean` | Whether modified or not |
+| `success` | `boolean` | Whether posted or not |
 
 # ⭐️Get a Project List in Cart
 ## Request
