@@ -143,6 +143,26 @@ language는 브라우저단에 저장
 | --------- | --------- | ------------------------ |
 | `point` | `int` | Get point information  |
 
+# ⭐️Charging a point
+## Request
+
+### Endpoint
+
+**`POST`** `/api/point/charge`
+
+### Body
+
+| Property   | Type     | Description   |
+| ---------- | -------- | ------------- |
+| `point`       | `int` |    amount of point    |
+
+
+## Response
+
+| Property  | Type      | Description              |
+| --------- | --------- | ------------------------ |
+| `success` | `boolean` | Whether charged or not |
+
 # ⭐️Funding a Project
 ## Request
 
