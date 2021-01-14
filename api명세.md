@@ -39,6 +39,33 @@ language는 브라우저단에 저장
 | --------- | --------- | ------------------------ |
 | `success` | `boolean` | Whether signed in or not |
 
+# ⭐️Get Schedule Project List
+## Request
+
+### Endpoint
+
+**`GET`** `/api/schedule`
+
+## Response
+
+| Property  | Type      | Description              |
+| --------- | --------- | ------------------------ |
+| `projectList` | `Project[]` | Get Schedule Project list  |
+
+# ⭐️Get Soon Success List
+## Request
+
+### Endpoint
+
+**`GET`** `/api/success`
+
+## Response
+
+| Property  | Type      | Description              |
+| --------- | --------- | ------------------------ |
+| `projectList` | `Project[]` | Get Soon Success Project list  |
+
+
 # ⭐️Get Jjim List
 ## Request
 
