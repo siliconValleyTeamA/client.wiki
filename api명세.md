@@ -16,9 +16,6 @@
 | ---------- | -------- | ------------- |
 | `id`    | `string` | User Github ID       |
 
-language는 브라우저단에 저장
-따라서 수정도 필요없음. 브라우저에서 수정하면됨.
-
 ## Response
 
 | Property  | Type      | Description              |
@@ -44,7 +41,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/schedule`
+**`GET`** `/api/schedules`
 
 ## Response
 
@@ -71,7 +68,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/jjim`
+**`GET`** `/api/user/jjims`
 
 ## Response
 
@@ -84,7 +81,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`POST`** `/api/jjim/`
+**`POST`** `/api/user/jjims`
 
 ### Body
 
@@ -103,7 +100,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`DELETE`** `/api/jjim/`
+**`DELETE`** `/api/user/jjims`
 
 ### Body
 
@@ -135,7 +132,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/user/point`
+**`GET`** `/api/user/points`
 
 ## Response
 
@@ -148,7 +145,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`POST`** `/api/user/point/charge`
+**`POST`** `/api/user/points`
 
 ### Body
 
@@ -168,7 +165,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`POST`** `/api/user/funding`
+**`POST`** `/api/user/fundings`
 
 ### Body
 
@@ -189,7 +186,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/cart`
+**`GET`** `/api/user/carts`
 
 ## Response
 
@@ -202,7 +199,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`POST`** `/api/user/cart/`
+**`POST`** `/api/user/carts`
 
 ### Body
 
@@ -221,7 +218,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`PUT`** `/api/user/cart/`
+**`PUT`** `/api/user/carts`
 
 ### Body
 
@@ -241,7 +238,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`DELETE`** `/api/user/cart/`
+**`DELETE`** `/api/user/carts`
 
 ### Body
 
@@ -256,13 +253,12 @@ language는 브라우저단에 저장
 | `success` | `boolean` | Whether deleted or not |
 
 
-
 # ⭐️Get ProjectList 
 ## Request
 
 ### Endpoint
 
-**`GET`** `/api/category/:categoryId/:filterType`
+**`GET`** `/api/categories/:categoryId/:filterType`
 
 ## Response
 
@@ -275,7 +271,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/category`
+**`GET`** `/api/categories`
 
 
 ## Response
@@ -288,7 +284,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/popular`
+**`GET`** `/api/populars`
 
 ## Response
 
@@ -302,7 +298,7 @@ language는 브라우저단에 저장
 
 ### Endpoint
 
-**`GET`** `/api/project/:projectId`
+**`GET`** `/api/projects/:projectId`
 
 ## Response
 
