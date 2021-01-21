@@ -11,7 +11,7 @@
 
 - 도커 추가할 예정입니다.
 ## 사용기술
-<img width="811" alt="스크린샷 2021-01-08 오전 10 14 01" src="https://files.slack.com/files-pri/T01HVQYTVL1-F01KJKDCSEQ/_______________________________2021-01-21_________________11.14.23.png">
+<img width="1124" alt="스크린샷 2021-01-21 오전 11 18 59" src="https://user-images.githubusercontent.com/67946956/105271396-c1f52a00-5bda-11eb-91e9-084ad8adf544.png">
 
 - 여유가 된다면 CI/CD도 하려 합니다.
 
