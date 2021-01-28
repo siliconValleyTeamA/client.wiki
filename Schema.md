@@ -1,5 +1,5 @@
-![스크린샷 2021-01-27 오후 4 46 59](https://user-images.githubusercontent.com/49175629/105959486-4bb36480-60bf-11eb-9a07-5c2e2dda894a.png)
 
+<img width="908" alt="스크린샷 2021-01-28 오후 3 07 14" src="https://user-images.githubusercontent.com/67946956/106097415-a067e580-617a-11eb-8b38-4feea9fd7f22.png">
 
 📍 https://sqldbm.com/Home/
 
