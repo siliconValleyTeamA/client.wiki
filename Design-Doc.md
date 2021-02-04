@@ -7,11 +7,11 @@
 **기존 펀딩사이트와 다른 기능**: 선택한 국가 언어와 회원가입을 할 때 입력받은 관심사를 기반으로 각 나라에서 잘 판매되는 프로젝트나 개인의 관심사에 관련한 프로젝트를 추천합니다. 펀딩 방식은 사용자가 회원가입을 할 때 주어진 포인트를 사용하도록 합니다.
  
 ## 동작방식
-<img width="725" alt="스크린샷 2021-01-08 오전 10 13 21" src="https://user-images.githubusercontent.com/67946956/103968885-0ed30c80-51a8-11eb-8be5-b147487e2737.png">
+<img width="1127" alt="스크린샷 2021-02-04 오후 4 54 44" src="https://user-images.githubusercontent.com/67946956/106861861-b260ff80-6709-11eb-9ff6-b81966fe8ca5.png">
 
 - 도커 추가할 예정입니다.
 ## 사용기술
-<img width="1124" alt="스크린샷 2021-01-21 오전 11 18 59" src="https://user-images.githubusercontent.com/67946956/105271396-c1f52a00-5bda-11eb-91e9-084ad8adf544.png">
+<img width="1127" alt="스크린샷 2021-02-04 오후 4 52 46" src="https://user-images.githubusercontent.com/67946956/106861765-8fcee680-6709-11eb-93e2-9d9839cd39d6.png">
 
 - 여유가 된다면 CI/CD도 하려 합니다.
 
